@@ -1,0 +1,147 @@
+[
+  {
+    "questionNo": 1,
+    "question": "The flock of birds _____ in the sky.",
+    "options": ["fly", "flies", "flying", "is flying"],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Neither the cat nor the dogs _____ interested in the toy.",
+    "options": ["is", "are", "was", "were"],
+    "correct": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "The cat ____ on the mat.",
+    "options": ["sit", "sits", "sitting", "are sitting"],
+    "correct": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "The dogs ____ in the park.",
+    "options": ["play", "plays", "playing", "played"],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "She ____ very fast.",
+    "options": ["run", "runs", "running", "runned"],
+    "correct": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Tom and Jerry ____ best friends.",
+    "options": ["is", "are", "has", "be"],
+    "correct": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Neither the teacher nor the students ____ the answer.",
+    "options": ["knows", "know", "knowing", "known"],
+    "correct": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Bread and butter ____ my favourite breakfast.",
+    "options": ["is", "are", "were"],
+    "correct": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "The book, along with the notes, ____ on the table.",
+    "options": ["is", "are", "be", "were"],
+    "correct": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "There ____ a lot of homework to do.",
+    "options": ["is", "are", "be", "have"],
+    "correct": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which sentence has correct subject-verb agreement?",
+    "options": [
+      "Neither the teacher nor the students was paying attention.",
+      "Neither the teacher nor the students were paying attention.",
+      "Neither the teacher nor the students is paying attention.",
+      "Neither the teacher nor the students has paying attention."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the correct sentence:",
+    "options": [
+      "The team are arguing about the rules.",
+      "The team is arguing about the rules.",
+      "The team were arguing about the rules.",
+      "The team has argue about the rules."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Which sentence is correct?",
+    "options": [
+      "Either the cat or the dogs are responsible for the mess.",
+      "Either the cat or the dogs is responsible for the mess.",
+      "Either the cat or the dogs has responsible for the mess.",
+      "Either the cat or the dogs has been responsible for the mess."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "The news are surprising.",
+      "The news were surprising.",
+      "The news is surprising.",
+      "The news have been surprising."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "What is a compound subject?",
+    "options": [
+      "A subject made of two or more nouns/pronouns joined by a conjunction",
+      "A subject with an adjective",
+      "A subject that is always singular",
+      "A subject with a plural verb"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "The jury _____ still deliberating on the verdict.",
+    "options": ["is", "are"],
+    "correct": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "A flock of geese _____ flying overhead.",
+    "options": ["was", "had"],
+    "correct": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "The scissors _____ missing from the drawer.",
+    "options": ["is", "are"],
+    "correct": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Physics _____ my favourite subject in school.",
+    "options": ["was", "were"],
+    "correct": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "The news of the earthquake _____ shocked everyone.",
+    "options": ["has", "have"],
+    "correct": 0
+  }
+]
